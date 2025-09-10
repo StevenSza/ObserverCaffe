@@ -1,0 +1,6 @@
+Observer\BaristaConcreto.class
+com\mycompany\observercafe\ObserverCafe.class
+Main\Main.class
+Observer\Barista.class
+Subject\Productor.class
+Subject\Cooperativa.class
